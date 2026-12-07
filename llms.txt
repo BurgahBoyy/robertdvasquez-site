@@ -30,4 +30,5 @@ accounts plus Codex and Gemini, on Postgres at Render with workers on Hetzner.
 - Trucker Co-Pilot (beta) and an AI toxicology risk model (R&D).
 
 ## Proof
+Measured 88-day record building Tourney: 2,960 of 2,960 units of work done by AI agents; 44% of finished work done overnight.
 206 government bids submitted, many with a working prototype built for the buyer.

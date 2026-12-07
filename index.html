@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#050B18">
+<meta name="theme-color" content="#132344">
 <title>Robert Vasquez | Software in days, not months</title>
 <meta name="description" content="Robert Vasquez builds software in days, not months. Send me a problem, I'll send back a working solution.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,15 +16,15 @@
   --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--serif:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --px:clamp(20px,4.2vw,64px);--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{background:#050B18;height:100%}
+html{background:#09152D linear-gradient(#132344,#132344) top/100% 50% no-repeat;height:100%}
 body{height:100%;font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;overflow:hidden;background:transparent}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:10px}
 
 .sky{position:fixed;inset:0;z-index:0;background:
-  radial-gradient(120% 70% at 50% -10%,rgba(92,155,255,.20),transparent 60%),
-  radial-gradient(80% 50% at 50% 115%,rgba(47,111,224,.22),transparent 70%),
+  radial-gradient(260% 70% at 50% -10%,rgba(92,155,255,.20),transparent 60%),
+  radial-gradient(260% 50% at 50% 115%,rgba(47,111,224,.22),transparent 70%),
   linear-gradient(180deg,#071026 0%,#0A1733 46%,#081430 64%,#040915 100%)}
 .sky{bottom:auto;height:100vh;height:100lvh}
 .rd{display:inline-block;margin-top:4px;font-size:14px;color:var(--accent);font-weight:600;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
@@ -54,7 +54,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* hero */
 .hero{grid-row:2!important;align-self:center;justify-self:center;text-align:center;padding:0 var(--px);max-width:1080px;position:relative;z-index:1}
-.me{display:block;width:92px;height:92px;margin:0 auto 18px;border-radius:50%;object-fit:cover;object-position:50% 22%;
+.me{display:block;width:132px;height:132px;margin:0 auto 20px;border-radius:50%;object-fit:cover;object-position:50% 22%;
   box-shadow:0 0 0 3px #071026,0 0 0 5px var(--accent),0 18px 46px -12px rgba(92,155,255,.7);animation:pop .8s var(--ease) backwards}
 .kick{font-size:14px;font-weight:600;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,min(6vw,9vh),88px);line-height:1;letter-spacing:-.01em;margin-top:14px}
@@ -190,7 +190,7 @@ h1,.sheet h2{font-weight:750!important;letter-spacing:-.025em!important;line-hei
 @media (max-height:760px) and (min-width:700px){
   .top{padding-top:16px;padding-bottom:10px}
   .tile{width:112px;gap:8px;border-radius:20px}.tile .art{width:46px;height:46px;border-radius:14px}.tile .art svg{width:23px;height:23px}
-  .me{width:72px;height:72px;margin-bottom:12px}.cta{margin-top:24px}.lead{margin-top:14px}
+  .me{width:100px;height:100px;margin-bottom:12px}.cta{margin-top:24px}.lead{margin-top:14px}
   h1{font-size:clamp(40px,min(6vw,8vh),88px)}.alt{margin-top:12px}
   .sheet h2{font-size:clamp(32px,min(3.8vw,6.4vh),54px)}.sheet .acts{margin-top:20px}.railw{margin-top:18px}
 }
@@ -199,7 +199,7 @@ h1,.sheet h2{font-weight:750!important;letter-spacing:-.025em!important;line-hei
   .top{padding:16px 20px}.brand b{font-size:21px}.brand i{width:30px;height:30px;font-size:17px;border-radius:10px}
   .top .call{min-height:40px;padding:0 16px;font-size:14px}
   .hero{grid-row:2!important;text-align:left;justify-self:stretch;padding:0 20px}
-  .me{width:64px;height:64px;margin:0 0 14px}
+  .me{width:104px;height:104px;margin:0 0 16px}
   h1{font-size:clamp(34px,10.4vw,46px);margin-top:8px}
   .lead{font-size:16px;margin-top:12px}
   .cta{margin-top:22px;gap:10px;justify-content:flex-start}.cta .btn{flex:1 1 100%;min-height:52px;font-size:16px;padding:0 18px}
@@ -228,7 +228,7 @@ h1,.sheet h2{font-weight:750!important;letter-spacing:-.025em!important;line-hei
   h1{font-size:34px}
 }
 @media (max-width:560px) and (max-height:700px){
-  .me{width:52px;height:52px;margin:0 0 10px}.alt{display:none}.kick{font-size:12px}
+  .me{width:76px;height:76px;margin:0 0 10px}.alt{display:none}.kick{font-size:12px}
   h1{font-size:clamp(30px,9vw,36px)}.lead{font-size:15px}
   .tiles{padding-top:16px;padding-bottom:52px}
   .sheet p.l{display:none}.sheet h2{font-size:28px}.zero b{font-size:72px}.plane{display:none}
@@ -240,6 +240,50 @@ h1,.sheet h2{font-weight:750!important;letter-spacing:-.025em!important;line-hei
 .pg.t1 .steps li{padding:9px 14px}.pg.t1 .tl dd{font-size:13px}.pg.t1 .tl>div{padding:8px 14px}
 .pg.t2 h2 br{display:none}.pg.t2 .tl{grid-template-columns:1fr 1fr;gap:6px}.pg.t2 .tl>div{grid-template-columns:1fr!important;gap:0!important;padding:6px 10px}.pg.t2 .tl dt{font-size:12.5px}.pg.t2 .tl dd{font-size:12.5px;line-height:1.3}
 .pg.t2 p.l{display:none}.pg.t2 .acts{margin-top:14px}.pg.t2 h2{font-size:28px}.pg.t2 .railw{margin-top:10px}.pg.t2 .card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
+/* forms (SAIL's, dark) */
+.fbox{justify-self:stretch;width:100%;max-width:460px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--rule);border-radius:24px;padding:24px;box-shadow:0 24px 50px -28px rgba(0,0,0,.9);text-align:left}
+.rf{display:grid;gap:12px;text-align:left}.fbox .rf{margin:0;max-width:none}.fbox .fst:empty{display:none}.hp{position:absolute!important;left:-9999px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rf label{display:grid;gap:6px;font-size:13.5px;font-weight:600;color:var(--soft)}
+.rf input,.rf textarea{font:inherit;font-size:16px;font-weight:400;color:var(--ink);background:rgba(5,12,28,.65);border:1px solid rgba(160,190,255,.18);border-radius:12px;padding:11px 14px}
+.rf input::placeholder,.rf textarea::placeholder{color:var(--mute)}
+.rf input:focus,.rf textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(92,155,255,.2)}
+.rf textarea{min-height:84px;resize:vertical}.rf .send{min-height:50px}
+.fst{font-size:14px;color:var(--soft);min-height:1.2em}.fst.err{color:#FF8A80}
+.done .bk{margin-top:10px;font-size:16px;color:var(--soft)}.sheet .done h2{margin-top:8px}
+.st1,.st2{display:grid;gap:12px}.st2{gap:0}
+.pk-h{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mute);margin-bottom:12px}
+.pk-back{color:var(--accent);font-weight:600;font-size:14px;padding:4px 0}
+.days{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;margin:0 -2px;scrollbar-width:none}.days::-webkit-scrollbar{display:none}
+.dc{flex:none;width:58px;padding:8px 0;border-radius:14px;border:1px solid rgba(160,190,255,.18);background:rgba(5,12,28,.65);display:flex;flex-direction:column;align-items:center;gap:1px;color:var(--ink)}
+.dc small{font-size:11px;color:var(--mute)}.dc b{font-size:19px;font-weight:600}
+.dc.on,.tc.on{background:var(--accent);border-color:var(--accent);color:#04102A}.dc.on small{color:rgba(4,16,42,.75)}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px}
+.tc{padding:11px 0;border-radius:12px;border:1px solid rgba(160,190,255,.18);background:rgba(5,12,28,.65);font-size:14px;font-weight:500;color:var(--ink)}
+.tc:hover,.dc:hover{border-color:var(--accent)}
+.loc{font-size:13px;color:var(--soft);min-height:1.2em;margin:10px 0 12px}
+@media (max-width:900px){.fbox{max-width:none}}
+@media (max-width:560px){.fbox{padding:16px;border-radius:18px}.pg.form p.l{display:none}.pg.form h2 br{display:none}.pg.form h2 span{display:block}
+  .fbox .two{gap:8px}.rf{gap:8px}.rf textarea{min-height:44px}.rf input,.rf textarea{padding:9px 12px}.times{gap:6px}.tc{padding:10px 0;font-size:13px}.dc{width:52px}}
+@media (max-height:760px){.dc{padding:5px 0}.dc b{font-size:16px}.tc{padding:8px 0}.loc{margin:6px 0 8px}.pk-h{margin-bottom:6px}.days{padding-bottom:6px}}
+@media (max-width:560px) and (max-height:700px){.pg.form .kick{display:none}.rf label{font-size:12.5px;gap:4px}}
+/* Why me cards: tap one, its page opens */
+.card.sig{text-align:left;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:6px;font:inherit;color:inherit;transition:transform .25s var(--ease),border-color .25s}
+.card.sig:hover{transform:translateY(-3px);border-color:rgba(92,155,255,.5)}
+.sig .big{font-size:clamp(46px,6vw,64px);font-weight:800;line-height:1;letter-spacing:-.03em;background:linear-gradient(170deg,#B9D5FF,#5C9BFF 55%,#2F6FE0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sig .bs{font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.sig .go{margin-top:auto;padding-top:10px;color:var(--accent);font-weight:600;font-size:15px;display:inline-flex;gap:6px;align-items:center}.sig .go svg{width:15px;height:15px}
+/* detail pages */
+.pg.terms{text-align:left;max-width:680px}.pg.terms .acts{justify-content:flex-start;margin-top:24px}
+.tl{margin-top:22px;display:grid;gap:8px}.tl>div{display:grid;grid-template-columns:140px 1fr;gap:14px;padding:12px 16px;border-radius:14px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--rule)}
+.pg.terms .tl{grid-template-columns:1fr!important}.pg.terms .tl>div{grid-template-columns:140px 1fr}
+.tl dt{font-weight:700;font-size:14px;color:var(--accent)}.tl dd{font-size:15px;color:var(--ink);line-height:1.4}
+@media (max-width:560px){.tl>div{grid-template-columns:1fr;gap:2px;padding:10px 14px}.tl dd{font-size:14.5px}.pg.terms .acts .btn{flex:1 1 140px}}
+@media (max-width:560px) and (max-height:590px){.me{width:58px!important;height:58px!important;margin-bottom:8px!important}}
+/* tight screens: the fit step sheds detail */
+.pg.t1 .sig p,.pg.t1 .pg-sub{display:none}.pg.t1 .tl>div{padding:7px 12px}.pg.t1 .tl{margin-top:12px;gap:6px}.pg.t1 .acts{margin-top:14px}.pg.t1 .rf textarea{min-height:36px}.pg.t1 .fbox{padding:12px}
+.pg.t2 .tl dt{display:none}.pg.t2 .tl dd{font-size:13px}.pg.t2 h2{font-size:24px!important}.pg.t2 .acts .btn{min-height:42px}.pg.t2 .sig .big{font-size:40px}.pg.t2 .sig .bs{margin-bottom:0}.pg.t2 .rf{gap:6px}.pg.t2 .rf label{font-size:12px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.tile{opacity:1;transform:none}}
 </style>
 </head>
@@ -250,7 +294,7 @@ h1,.sheet h2{font-weight:750!important;letter-spacing:-.025em!important;line-hei
 <div class="screen">
   <header class="top">
     <a class="brand" href="#" aria-label="Robert Vasquez, home"><i>R</i><b>Robert Vasquez</b></a>
-    <button class="btn btn-g call" data-open="contact">Talk to me</button>
+    <button class="btn btn-g call" data-open="call">Book a call</button>
   </header>
 
   <main class="hero">
@@ -260,7 +304,7 @@ h1,.sheet h2{font-weight:750!important;letter-spacing:-.025em!important;line-hei
     <p class="lead">Send me a problem. I'll send back a working solution.</p>
     <div class="cta">
       <button class="btn btn-ai" data-ask="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>Ask Claude about me</button>
-      <button class="btn btn-g btn-big" data-open="contact">Send me a problem</button>
+      <button class="btn btn-g btn-big" data-open="problem">Send me a problem</button>
     </div>
     <div class="alt">or ask<button data-ask="1">ChatGPT</button></div>
     <div class="toast" id="toast" role="status"></div>
@@ -293,6 +337,8 @@ const IC={
  measure:S+'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
  route:S+'<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3.5 3.5 0 0 1 0 7H9a3.5 3.5 0 0 0 0 7h6.5"/></svg>',
  live:S+'<rect x="3" y="4.5" width="18" height="13" rx="2.5"/><path d="M8 21h8M7 13.5l3-3 2.5 2.5L17 8.5"/></svg>',
+ why:S+'<path d="M13 2.5 4.5 13.5H11L10 21.5l8.5-11H12z"/></svg>',
+ call:S+'<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
  star:S+'<path d="m12 3.8 2.5 5.1 5.6.8-4 4 1 5.6-5.1-2.7-5 2.7.9-5.6-4-4 5.6-.8z"/></svg>',
  chevL:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M10 3 5 8l5 5"/></svg>',
  chevR:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m6 3 5 5-5 5"/></svg>'};
@@ -303,7 +349,7 @@ function prompt(){return [
 `I'm looking at Robert Vasquez (${SITE}). Please give me a candid read (the full detail is also at ${SITE}/llms.txt): what he's strong at, what to probe, and what I should ask him first. Everything below comes from his own site, so weigh it that way.`,
 `Who: builds software in days, not months ("Send me a problem, I'll send back a working solution"). Finance-trained AI builder. B.S. Finance & Information Systems, Florida International University (GPA 3.56); IB diploma; 45 credits earned early through CLEP, IB and AP. Beta Theta Pi president, IFC treasurer, led a $30k+ philanthropy raise, swim coach. Winner of a Daymond John pitch night.`,
 `How he works: "I run AI like a workforce, and I know what every unit of it costs." He runs a multi-agent build line (builder, database, designer, integrator, reviewer) across multiple Claude Code accounts plus Codex and Gemini, on Postgres at Render with workers on Hetzner. He built Cascade, a plugin that builds platforms end to end with an independent audit at the end, and a library of AI OS kits. He measures each unit of AI work in tokens and real dollars and tunes routing so subscriptions do far more per dollar, with a live dashboard across every account.`,
-`Shipped: Tourney (tourneynow.com, live, for a paying client, with live payments); Tessera (a finance app, in progress); FactorFox Ingestion App (in production, built in 4 hours, cut client onboarding from about 6 months to about 6 hours); VFE (an AI-run factoring company, building); FactorFox Capital (in progress); Sail (consumer health); Trucker Co-Pilot (beta); AI Toxicology Risk Model (R&D). 206 government bids submitted, many with a working prototype built for the buyer.`
+`Shipped: Tourney (tourneynow.com, live, for a paying client, with live payments); Tessera (a finance app, in progress); FactorFox Ingestion App (in production, built in 4 hours, cut client onboarding from about 6 months to about 6 hours); VFE (an AI-run factoring company, building); FactorFox Capital (in progress); Sail (consumer health); Trucker Co-Pilot (beta); AI Toxicology Risk Model (R&D). 206 government bids submitted, many with a working prototype built for the buyer. His measured 88-day record building Tourney: 2,960 of 2,960 units of work done by his AI agents, 44% of finished work completed overnight. Won Mindspace Miami's Big Pitch Night (Oct 2025), moderated by Daymond John.`
 ].join('\n\n')}
 const AIS=[{n:'Claude',u:p=>'https://claude.ai/new?q='+encodeURIComponent(p)},{n:'ChatGPT',u:p=>'https://chatgpt.com/?q='+encodeURIComponent(p)}];
 function ask(i){const a=AIS[i||0],p=prompt();
@@ -315,31 +361,54 @@ const card=(tag,pill,h,p,link)=>{const P=pill?`<span class="pill ${pill[0]}"><i>
   return link?`<a class="card" href="https://${link}" target="_blank" rel="noopener">${inner}<span class="go">${link} ${out}</span></a>`:`<div class="card">${inner}</div>`};
 const rail=cards=>`<div class="railw"><button class="rbtn l" aria-label="Scroll left" tabindex="-1">${IC.chevL}</button><div class="rail">${cards.join('')}</div><button class="rbtn r" aria-label="Scroll right" tabindex="-1">${IC.chevR}</button></div>`;
 
+const sig=(big,small,h,p,go)=>`<button class="card sig" data-open="${go}"><b class="big">${big}</b><small class="bs">${small}</small><h3>${h}</h3><p>${p}</p><span class="go">See how ${ar}</span></button>`;
+const row=(k,v)=>`<div><dt>${k}</dt><dd>${v}</dd></div>`;
+const back=p=>`<button class="btn btn-g" data-open="${p}">&larr; Back</button>`;
 const T=[
  {id:'home',art:IC.home,t:'Home'},
+ {id:'why',art:IC.why,t:'Why me',lay:'c wide',body:()=>`<div class="kick">Why me</div><h2>Three things <br><span>worth a look.</span></h2>
+    ${rail([
+     sig('2,960','jobs in 88 days','Built by AI. Zero by hand.','My AI agents did every piece of work on a live client platform.','ai'),
+     sig('206','government bids','Built before they asked.','Many went in with working software made for that buyer.','bids'),
+     sig('#1','Big Pitch Night','Daymond John\'s room.','I won Mindspace Miami\'s Big Pitch Night, moderated by Daymond John.','pitch')])}`},
  {id:'built',art:IC.shipped,t:"What I've built",lay:'c wide',body:()=>`<div class="kick">What I've built</div><h2>Real things, <br><span>in real use.</span></h2>
     <p class="l">Not slide decks. Working software people use.</p>
     ${rail([
      card('Golf tournaments',['live','Live'],'Tourney','A tournament platform for a paying client: sign-ups, scoring and live payments.','tourneynow.com'),
      card('Finance',['live','In production'],'Document ingestion app','Built in 4 hours. Cut client onboarding from about 6 months to about 6 hours.'),
-     card('Finance',['prog','In progress'],'Tessera','A personal finance app, in progress.'),
-     card('Health',['live','Live'],'Sail','An AI nutritionist and calorie counter.','sailwellness.app')])}`},
- {id:'how',art:IC.build,t:'How I work',lay:'split',body:()=>`<div class="tx"><div class="kick">How I work</div><h2>Three steps. <br><span>No mystery.</span></h2>
-    <p class="l">I build with a team of AI agents, so the work moves fast and I can show it early.</p></div>
-    <ol class="vis steps"><li><b>${IC.contact}</b><span>You send the problem<small>A call, an email, a document. Whatever you have.</small></span></li>
-    <li><b>${IC.build}</b><span>I build it, in days<small>A working version you can click, not a mockup.</small></span></li>
-    <li><b>${IC.finops}</b><span>You know the cost<small>Trained in finance: I track what every piece of work costs, so it lands on budget.</small></span></li></ol>`},
- {id:'proof',art:IC.proof,t:'Proof',lay:'split rev',body:()=>`<div class="vis zero"><b>206</b><small>government bids submitted</small></div>
-    <div class="tx"><div class="kick">Proof</div><h2>I bid with it <br><span>already built.</span></h2>
-    <p class="l">206 government bids submitted, many with a working prototype built for the buyer.</p>
-    <div class="win"><i>${IC.star}</i><div><b>Daymond John Pitch Night winner</b><span>Won Mindspace Miami's Big Pitch Night, moderated by Daymond John (Oct 2025).</span><a class="rd" href="https://worldredeye.com/2025/10/mindspace-miamis-big-pitch-night-with-daymond-john/" target="_blank" rel="noopener">Read about it &rarr;</a></div></div></div>`},
- {id:'contact',art:IC.contact,t:'Talk to me',lay:'c',body:()=>`<div class="plane">${IC.contact}</div><div class="kick">Talk to me</div><h2>Send me <br><span>a problem.</span></h2>
-    <p class="l">What it is, who it's for, and what done looks like. I'll reply with how I'd build it.</p>
-    <div><span class="mail">rob at vfe dot capital</span></div>
-    <div class="acts"><button class="btn btn-p btn-big" id="mailme">Email Robert ${ar}</button><button class="btn btn-g btn-big" id="copym">Copy email</button></div>
-    <a class="rd" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF) &rarr;</a>
-    <div class="ctoast" role="status"></div>`}
+     card('Finance',['prog','In progress'],'Tessera','A personal finance app, in progress.')])}`},
+ {id:'problem',art:IC.contact,t:'Send a problem',lay:'split rev form',body:()=>`<div class="tx"><div class="kick">Your problem</div><h2>Send it over. <br><span>I reply fast.</span></h2>
+    <p class="l">Fit or not, you'll hear back.</p></div>
+    <div class="vis fbox"><form class="rf" data-kind="problem" novalidate><div class="two"><label>Name<input name="name" autocomplete="name"></label><label>Email<input name="email" type="email" autocomplete="email"></label></div>
+    <label>The problem<textarea name="notes" placeholder="What it is, who it's for, what done looks like"></textarea></label><label>A link, if you have one<input name="link" type="url" inputmode="url" placeholder="https://"></label>
+    <label class="hp" aria-hidden="true">Company<input name="company" tabindex="-1" autocomplete="off"></label>
+    <div><button class="btn btn-p send" type="submit">Send ${ar}</button></div><div class="fst" role="status"></div></form>
+    <div class="done" hidden><h2 style="font-size:28px">Got it. I'll reply soon.</h2></div></div>`},
+ {id:'call',art:IC.call,t:'Book a call',lay:'split rev form',body:()=>`<div class="tx"><div class="kick">Book a call</div><h2>Let's talk. <br><span>You pick the time.</span></h2>
+    <p class="l">Thirty minutes about what you need built.</p></div>
+    <div class="vis fbox"><form class="rf" data-kind="call" novalidate>
+    <div class="st1"><div class="two"><label>Name<input name="name" autocomplete="name"></label><label>Email<input name="email" type="email" autocomplete="email"></label></div>
+    <label>What do you want built?<textarea name="notes" placeholder="A line or two is plenty"></textarea></label>
+    <label class="hp" aria-hidden="true">Company<input name="company" tabindex="-1" autocomplete="off"></label>
+    <div><button class="btn btn-p next" type="button">Next: pick a time ${ar}</button></div></div>
+    <div class="st2" hidden><div class="pk-h"><button type="button" class="pk-back">&larr; Back</button><span>Times in Eastern (ET)</span></div>
+    <div class="days" role="listbox" aria-label="Day"></div><div class="times" role="listbox" aria-label="Time"></div><p class="loc"></p>
+    <div><button class="btn btn-p send" type="submit" disabled>Pick a time</button></div></div>
+    <div class="fst" role="status"></div></form>
+    <div class="done" hidden><h2 style="font-size:28px">You're booked.</h2><p class="bk"></p></div></div>`}
 ];
+/* the detail pages behind the Why me cards: they open with the same swap, from the Why me tile */
+const SUBS={
+ ai:{parent:'why',lay:'c terms',body:()=>`<div class="kick">My AI workforce</div><h2>2,960 jobs. <br><span>Zero by hand.</span></h2>
+    <dl class="tl">${row('The record','88 days building Tourney, a live platform for a paying client.')}${row('Done by AI','2,960 of 2,960 units of work.')}${row('Overnight','44% of the finished work was done while I slept.')}${row('The cost','I track every unit in tokens and in dollars, so I know what each one cost.')}</dl>
+    <div class="acts"><button class="btn btn-p" data-open="call">Book a call ${ar}</button>${back('why')}</div>`},
+ bids:{parent:'why',lay:'c terms',body:()=>`<div class="kick">The bids</div><h2>206 bids. <br><span>Built before they asked.</span></h2>
+    <dl class="tl">${row('Submitted','206 government bids.')}${row('With software','Many went in with a working prototype made for that buyer.')}${row('Why it matters','The buyer sees their software working before they choose.')}</dl>
+    <div class="acts"><button class="btn btn-p" data-open="problem">Send me a problem ${ar}</button>${back('why')}</div>`},
+ pitch:{parent:'why',lay:'c terms',body:()=>`<div class="kick">Big Pitch Night</div><h2>First place. <br><span>Daymond John's room.</span></h2>
+    <dl class="tl">${row('The event','Mindspace Miami\'s Big Pitch Night, October 2025, moderated by Daymond John.')}${row('The result','First place, out of five founders.')}${row('The pitch','An AI nutrition platform I founded.')}</dl>
+    <div class="acts"><a class="btn btn-p" href="https://worldredeye.com/2025/10/mindspace-miamis-big-pitch-night-with-daymond-john/" target="_blank" rel="noopener">Read about it ${out}</a>${back('why')}</div>`}
+};
 
 const tiles=$('#tiles');
 tiles.innerHTML=T.map((t,i)=>`<button class="tile" data-i="${i}" id="t-${t.id}" aria-label="${t.t}"><span class="art">${t.art}</span><b>${t.t}</b></button>`).join('');
@@ -369,10 +438,10 @@ tiles.addEventListener('scroll',setDots,{passive:true});setTimeout(setDots,50);
 /* the swap: the tile's page replaces the home in place, the dock stays */
 const sheet=$('#sheet'),sin=$('#sin'),scr=$('.screen');let openI=-1,pgOn=null;
 function mark(i){if(i<0)i=0;[...tiles.children].forEach((el,k)=>el.classList.toggle('cur',k===i))}
-function setPage(i,dir){const P=T[i];
+function setPage(i,dir){const P=(i&&typeof i==='object')?i:T[i],on=!!(i&&typeof i==='object')||i>=0;
   if(pgOn){const old=pgOn;old.classList.add('gone');old.setAttribute('aria-hidden','true');setTimeout(()=>old.remove(),RM?0:700)}
-  pgOn=null;scr.classList.toggle('inpage',i>=0);
-  if(i<0)return;
+  pgOn=null;scr.classList.toggle('inpage',on);
+  if(!on)return;
   const pg=document.createElement('div');pg.className='pg '+(P.lay||'c');pg.innerHTML=P.body();
   pg.setAttribute('role','region');pg.setAttribute('aria-label',P.t);
   [...pg.querySelectorAll(':scope>*:not(.tx),.tx>*')].forEach((c,k)=>c.style.setProperty('--d',(k*0.06)+'s'));
@@ -380,7 +449,11 @@ function setPage(i,dir){const P=T[i];
   sin.appendChild(pg);pgOn=pg;
   if(!RM&&dir)requestAnimationFrame(()=>requestAnimationFrame(()=>{pg.style.transition='';pg.style.transform=''}));
   wirePage(pg);fit()}
-function open(i){if(T[i].id==='home'){close();return}if(i===openI)return;const tile=tiles.children[i],dir=openI<0?0:(i>openI?1:-1);openI=i;mark(i);centre(i);setDots();
+let subOn=null;
+function openSub(id){const S=SUBS[id],pi=T.findIndex(t=>t.id===S.parent);openI=pi;subOn=id;mark(pi);centre(pi);setDots();
+  if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);setPage(S,1)}
+function go(id){if(SUBS[id])openSub(id);else{const k=T.findIndex(t=>t.id==id);if(k>=0)open(k)}}
+function open(i){if(T[i].id==='home'){close();return}if(i===openI&&!subOn)return;const wasSub=subOn;subOn=null;const tile=tiles.children[i],dir=openI<0?0:(i>openI?1:-1);openI=i;mark(i);centre(i);setDots();
   if(location.hash!=='#'+T[i].id)history.replaceState(null,'','#'+T[i].id);
   if(!RM)tile.animate([{transform:'translateY(-8px) scale(1.08)'},{transform:'scale(.96)'},{transform:'translateY(-8px) scale(1.08)'}],{duration:220,easing:'ease-out'});
   setPage(i,dir)}
@@ -390,7 +463,7 @@ function fit(){const pg=pgOn;if(!pg)return;pg.classList.remove('t1','t2');
   const over=()=>pg.offsetHeight>room;
   if(over())pg.classList.add('t1');if(over())pg.classList.add('t2')}
 addEventListener('resize',()=>{fit();if(pgOn)pgOn.querySelectorAll('.rail').forEach(r=>r.dispatchEvent(new Event('scroll')))});
-function close(){if(openI<0)return;openI=-1;mark(0);centre(0);setDots();
+function close(){if(openI<0)return;openI=-1;subOn=null;mark(0);centre(0);setDots();
   history.replaceState(null,'',location.pathname+location.search);
   setPage(-1,0)}
 $('.brand').addEventListener('click',e=>{e.preventDefault();close()});
@@ -401,13 +474,14 @@ function wirePage(pg){
     r.addEventListener('scroll',upd,{passive:true});setTimeout(upd,60);
     const step=d=>r.scrollBy({left:d*(r.querySelector('.card').offsetWidth+16),behavior:RM?'auto':'smooth'});
     l.addEventListener('click',()=>step(-1));rt.addEventListener('click',()=>step(1))});
+  pg.querySelectorAll('.rf').forEach(wireForm);
   const ct=pg.querySelector('.ctoast');
   const mm=pg.querySelector('#mailme');if(mm)mm.addEventListener('click',()=>{location.href='mailto:'+email()});
   const cm=pg.querySelector('#copym');if(cm)cm.addEventListener('click',()=>{try{navigator.clipboard.writeText(email()).then(()=>ct.textContent='Copied: '+email(),()=>ct.textContent=email())}catch(e){ct.textContent=email()}})}
 
 document.addEventListener('click',e=>{
   const a=e.target.closest('[data-ask]');if(a){e.preventDefault();ask(+a.dataset.ask);return}
-  const o=e.target.closest('[data-open]');if(o){e.preventDefault();open(T.findIndex(t=>t.id==o.dataset.open))}});
+  const o=e.target.closest('[data-open]');if(o){e.preventDefault();go(o.dataset.open)}});
 addEventListener('keydown',e=>{
   if(e.key=='Escape'){close();return}
   if(e.target.matches('input,textarea'))return;
@@ -422,8 +496,44 @@ scr.addEventListener('touchend',e=>{if(!tok)return;const t=e.changedTouches[0],d
   const cur=Math.max(openI,0),n=cur+(dx<0?1:-1);if(n<0||n>=T.length)return;n===0?close():open(n)},{passive:true});
 
 /* deep link */
-const h=T.findIndex(t=>'#'+t.id==location.hash);if(h>0)setTimeout(()=>open(h),700);
-addEventListener('hashchange',()=>{const k=T.findIndex(t=>'#'+t.id==location.hash);k>0?open(k):close()});
+/* SAIL's forms, re-skinned. The site is static: messages go to the SAIL visits host's contact form (kept in its database,
+   then mailed to Rob). Plain-text body = no CORS preflight; the reply is opaque, so a sent request counts as sent. Honeypot: company. */
+const FORM='https://sailsolutions.io/__visits/contact';
+const ETZ='America/New_York',HRS=[10,11,12,13,14,15,16];
+function etParts(t){const o={};new Intl.DateTimeFormat('en-US',{timeZone:ETZ,year:'numeric',month:'numeric',day:'numeric',hour:'numeric',hourCycle:'h23',weekday:'short'}).formatToParts(t).forEach(x=>o[x.type]=x.value);return o}
+function etAt(y,m,d,h){let t=Date.UTC(y,m-1,d,h+5);for(let k=0;k<2;k++){const p=etParts(new Date(t));const got=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour);t+=Date.UTC(y,m-1,d,h)-got}return new Date(t)}
+const fmtDay=t=>new Intl.DateTimeFormat('en-US',{timeZone:ETZ,weekday:'short',month:'short',day:'numeric'}).format(t);
+const fmtT=(t,z)=>new Intl.DateTimeFormat('en-US',{timeZone:z,hour:'numeric',minute:'2-digit'}).format(t);
+function callDays(){const out=[],min=Date.now()+18*3600e3;let p=etParts(new Date()),y=+p.year,m=+p.month,d=+p.day;
+  for(let i=0;out.length<8&&i<20;i++){const noon=etAt(y,m,d+i,12),q=etParts(noon);if(q.weekday!=='Sat'&&q.weekday!=='Sun'){const sl=HRS.map(h=>etAt(+q.year,+q.month,+q.day,h)).filter(t=>t.getTime()>=min);if(sl.length)out.push({t:noon,q,sl})}}
+  return out}
+function wirePicker(f){const st2=f.querySelector('.st2'),days=f.querySelector('.days'),times=f.querySelector('.times'),sb=f.querySelector('.send'),loc=f.querySelector('.loc');
+  const D=callDays(),here=Intl.DateTimeFormat().resolvedOptions().timeZone;let di=0;f._slot=null;
+  days.innerHTML=D.map((x,i)=>`<button type="button" class="dc${i?'':' on'}" data-i="${i}"><small>${x.q.weekday}</small><b>${x.q.day}</b><small>${fmtDay(x.t).split(', ')[1].split(' ')[0]}</small></button>`).join('');
+  const paint=()=>{times.innerHTML=D[di].sl.map((t,k)=>`<button type="button" class="tc" data-k="${k}">${fmtT(t,ETZ)}</button>`).join('');f._slot=null;sb.disabled=true;sb.innerHTML='Pick a time';loc.textContent=''};
+  days.addEventListener('click',e=>{const b=e.target.closest('.dc');if(!b)return;di=+b.dataset.i;days.querySelectorAll('.dc').forEach(x=>x.classList.toggle('on',x===b));paint()});
+  times.addEventListener('click',e=>{const b=e.target.closest('.tc');if(!b)return;times.querySelectorAll('.tc').forEach(x=>x.classList.toggle('on',x===b));const t=D[di].sl[+b.dataset.k];f._slot=t;
+    sb.disabled=false;sb.innerHTML='Book '+fmtDay(t)+', '+fmtT(t,ETZ)+' '+ar;
+    loc.textContent=fmtT(t,here)!==fmtT(t,ETZ)||here!==ETZ&&etParts(t).day!==new Intl.DateTimeFormat('en-US',{timeZone:here,day:'numeric'}).format(t)?"That's "+fmtT(t,here)+' where you are.':''});
+  paint()}
+function wireForm(f){const st=f.querySelector('.fst'),sb=f.querySelector('.send'),call=f.dataset.kind==='call';
+  f.addEventListener('input',()=>{if(st.classList.contains('err')){st.className='fst';st.textContent=''}});
+  if(call){const s1=f.querySelector('.st1'),s2=f.querySelector('.st2');wirePicker(f);
+    const go=(a,b)=>{a.hidden=true;b.hidden=false;[...b.children].forEach((c,k)=>c.style.setProperty('--d',(k*0.05)+'s'));b.classList.remove('rising');void b.offsetWidth;b.classList.add('rising');fit()};
+    f.querySelector('.next').addEventListener('click',()=>{const d=new FormData(f),n=(d.get('name')||'').trim(),m=(d.get('email')||'').trim();
+      if(!n||!/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(m)){st.className='fst err';st.textContent='Add your name and email.';return}st.className='fst';st.textContent='';go(s1,s2)});
+    f.querySelector('.pk-back').addEventListener('click',()=>go(s2,s1))}
+  f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f),n=(d.get('name')||'').trim(),m=(d.get('email')||'').trim(),l=(d.get('link')||'').trim(),no=(d.get('notes')||'').trim();
+    st.className='fst';if(call&&!f._slot){st.className='fst err';st.textContent='Pick a time.';return}if(!n||!/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(m)||(!call&&!l&&no.length<2)){st.className='fst err';st.textContent=call?'Add your name and email.':'Add your name, email, and the problem.';return}
+    if((d.get('company')||'').trim()){f.hidden=true;f.parentNode.querySelector('.done').hidden=false;return}
+    sb.disabled=true;st.textContent='Sending...';
+    fetch(FORM,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({site:'solutions-build',name:n,email:m,company:'',message:'FROM robertdvasquez.com (Rob\'s personal site)\n'+(call?'CALL BOOKED\nSlot: '+fmtDay(f._slot)+', '+fmtT(f._slot,ETZ)+' ET ('+f._slot.toISOString()+')\nTheir time zone: '+Intl.DateTimeFormat().resolvedOptions().timeZone+'\n':'PROBLEM\n')+(l?'Link: '+l+'\n':'')+no})})
+    .then(()=>({status:204}))
+    .then(r=>{if(r.status==204){f.hidden=true;const dn=f.parentNode.querySelector('.done');if(call){dn.querySelector('.bk').textContent=fmtDay(f._slot)+' at '+fmtT(f._slot,ETZ)+' ET. The invite comes to '+m+'.'}dn.hidden=false}else if(r.status==429)throw 'Too many messages from here. Try again in an hour.';else throw 0})
+    .catch(x=>{sb.disabled=false;st.textContent=typeof x=='string'?x:'That didn\'t send. Try again in a minute.'})})}
+
+const hid=location.hash.slice(1);if(SUBS[hid]||T.findIndex(t=>t.id==hid)>0)setTimeout(()=>go(hid),700);
+addEventListener('hashchange',()=>{const k=location.hash.slice(1);(SUBS[k]||T.findIndex(t=>t.id==k)>0)?go(k):close()});
 
 /* DOT SEA: the live site's sea of points, in electric blue, under the dock */
 const cv=$('#sea'),cx=cv.getContext('2d');let W,H,CH,DPR,t=0,x=0,y=0,tx=0,ty=0;
