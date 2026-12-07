@@ -2,10 +2,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#050B18">
-<title>Robert Vasquez | Finance-trained AI builder</title>
-<meta name="description" content="Robert Vasquez, finance-trained AI builder. I run AI like a workforce, and I know what every unit of it costs.">
+<title>Robert Vasquez | Software in days, not months</title>
+<meta name="description" content="Robert Vasquez builds software in days, not months. Send me a problem, I'll send back a working solution.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ROBSITE-APP-1207 R2. Engine = the PlayStation console home, taken as-is:
    one screen, hero in the middle, a dock of icon tiles (focus = lift, grow, ring), a tile's page swaps in above the dock
@@ -13,7 +13,7 @@
    Skin = Robert: dark midnight navy, electric blue #5C9BFF, Instrument Serif headings, Inter. */
 :root{--accent:#5C9BFF;--accent2:#8AB8FF;--deep:#2F6FE0;--ink:#EAF1FF;--soft:#A9B8D3;--mute:#7186A8;--rule:rgba(160,190,255,.12);--ok:#4ADE9B;--warn:#FFC266;
   --card:rgba(15,29,58,.72);--card2:rgba(20,38,74,.86);
-  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--serif:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --px:clamp(20px,4.2vw,64px);--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{background:#050B18;height:100%}
@@ -58,7 +58,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   box-shadow:0 0 0 3px #071026,0 0 0 5px var(--accent),0 18px 46px -12px rgba(92,155,255,.7);animation:pop .8s var(--ease) backwards}
 .kick{font-size:14px;font-weight:600;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,min(6vw,9vh),88px);line-height:1;letter-spacing:-.01em;margin-top:14px}
-h1 span,.sheet h2 span{font-style:italic;color:var(--accent)}
+h1 span,.sheet h2 span{font-style:normal;color:var(--accent)}
+h1,.sheet h2{font-weight:750!important;letter-spacing:-.025em!important;line-height:1.04!important}
+.card h3{font-weight:700!important;font-size:24px!important;letter-spacing:-.015em!important}
+.brand b{font-weight:700!important;font-size:19px!important;letter-spacing:-.01em!important}.brand i{font-weight:800}
+.zero b{font-weight:800!important}.mail{font-weight:600}
+.cta .btn-ai svg{width:18px;height:18px}
+@media (max-width:620px){.cta{flex-wrap:wrap}.cta .btn{flex:1 1 100%;justify-content:center}}
+.pg .rd{margin-top:14px}
 .lead{margin:22px auto 0;max-width:620px;font-size:clamp(16px,1.4vw,19px);color:var(--soft);line-height:1.5}
 .cta{margin-top:36px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
 .alt{margin-top:18px;font-size:14px;color:var(--mute)}
@@ -195,7 +202,7 @@ h1 span,.sheet h2 span{font-style:italic;color:var(--accent)}
   .me{width:64px;height:64px;margin:0 0 14px}
   h1{font-size:clamp(34px,10.4vw,46px);margin-top:8px}
   .lead{font-size:16px;margin-top:12px}
-  .cta{margin-top:22px;gap:10px;justify-content:flex-start}.cta .btn{flex:1 1 140px;min-height:52px;font-size:16px;padding:0 18px}
+  .cta{margin-top:22px;gap:10px;justify-content:flex-start}.cta .btn{flex:1 1 100%;min-height:52px;font-size:16px;padding:0 18px}
   .alt{margin-top:14px}.toast{font-size:13px}
   .tiles{gap:12px;padding:22px 20px 60px;margin-bottom:-40px;scroll-padding:0 20px;justify-content:flex-start}
   .tile{width:100px;border-radius:22px;scroll-snap-align:start;gap:10px}
@@ -243,19 +250,19 @@ h1 span,.sheet h2 span{font-style:italic;color:var(--accent)}
 <div class="screen">
   <header class="top">
     <a class="brand" href="#" aria-label="Robert Vasquez, home"><i>R</i><b>Robert Vasquez</b></a>
-    <button class="btn btn-g call" data-open="contact">Get in touch</button>
+    <button class="btn btn-g call" data-open="contact">Talk to me</button>
   </header>
 
   <main class="hero">
     <img class="me" src="assets/portrait.jpg" alt="Robert Vasquez">
     <div class="kick">Robert Vasquez</div>
-    <h1>Finance-trained <br><span>AI builder.</span></h1>
-    <p class="lead">I run AI like a workforce, and I know what every unit of it costs.</p>
+    <h1>Software in days, <br><span>not months.</span></h1>
+    <p class="lead">Send me a problem. I'll send back a working solution.</p>
     <div class="cta">
-      <a class="btn btn-ai" href="resume.pdf" target="_blank" rel="noopener">View resume <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
-      <button class="btn btn-g btn-big" data-open="contact">Get in touch</button>
+      <button class="btn btn-ai" data-ask="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>Ask Claude about me</button>
+      <button class="btn btn-g btn-big" data-open="contact">Send me a problem</button>
     </div>
-    <div class="alt">Ask your AI about Robert:<button data-ask="0">Claude</button><span class="sl">/</span><button data-ask="1">ChatGPT</button></div>
+    <div class="alt">or ask<button data-ask="1">ChatGPT</button></div>
     <div class="toast" id="toast" role="status"></div>
   </main>
 
@@ -293,8 +300,8 @@ const EM=['rob','vfe.capital'];const email=()=>EM.join('@');
 
 /* what the Ask buttons hand the visitor's AI: only what this site says */
 function prompt(){return [
-`I'm looking at Robert Vasquez (${SITE}). Please give me a candid read: what he's strong at, what to probe, and what I should ask him first. Everything below comes from his own site, so weigh it that way.`,
-`Who: a finance-trained AI builder. B.S. Finance & Information Systems, Florida International University (GPA 3.56); IB diploma; 45 credits earned early through CLEP, IB and AP. Beta Theta Pi president, IFC treasurer, led a $30k+ philanthropy raise, swim coach. Winner of a Daymond John pitch night.`,
+`I'm looking at Robert Vasquez (${SITE}). Please give me a candid read (the full detail is also at ${SITE}/llms.txt): what he's strong at, what to probe, and what I should ask him first. Everything below comes from his own site, so weigh it that way.`,
+`Who: builds software in days, not months ("Send me a problem, I'll send back a working solution"). Finance-trained AI builder. B.S. Finance & Information Systems, Florida International University (GPA 3.56); IB diploma; 45 credits earned early through CLEP, IB and AP. Beta Theta Pi president, IFC treasurer, led a $30k+ philanthropy raise, swim coach. Winner of a Daymond John pitch night.`,
 `How he works: "I run AI like a workforce, and I know what every unit of it costs." He runs a multi-agent build line (builder, database, designer, integrator, reviewer) across multiple Claude Code accounts plus Codex and Gemini, on Postgres at Render with workers on Hetzner. He built Cascade, a plugin that builds platforms end to end with an independent audit at the end, and a library of AI OS kits. He measures each unit of AI work in tokens and real dollars and tunes routing so subscriptions do far more per dollar, with a live dashboard across every account.`,
 `Shipped: Tourney (tourneynow.com, live, for a paying client, with live payments); Tessera (a finance app, in progress); FactorFox Ingestion App (in production, built in 4 hours, cut client onboarding from about 6 months to about 6 hours); VFE (an AI-run factoring company, building); FactorFox Capital (in progress); Sail (consumer health); Trucker Co-Pilot (beta); AI Toxicology Risk Model (R&D). 206 government bids submitted, many with a working prototype built for the buyer.`
 ].join('\n\n')}
@@ -310,44 +317,27 @@ const rail=cards=>`<div class="railw"><button class="rbtn l" aria-label="Scroll 
 
 const T=[
  {id:'home',art:IC.home,t:'Home'},
- {id:'build',art:IC.build,t:'Build',lay:'c wide',body:()=>`<div class="kick">Build</div><h2>I run AI like <br><span>a workforce.</span></h2>
-    <p class="l">A multi-agent build line ships the software. Each seat is an AI agent with one job, and the work moves down the line.</p>
+ {id:'built',art:IC.shipped,t:"What I've built",lay:'c wide',body:()=>`<div class="kick">What I've built</div><h2>Real things, <br><span>in real use.</span></h2>
+    <p class="l">Not slide decks. Working software people use.</p>
     ${rail([
-     `<div class="card"><div class="row"><span class="tag">The build line</span></div><h3>Five seats, in order.</h3><div class="chain"><span>Builder</span><em>→</em><span>Database</span><em>→</em><span>Designer</span><em>→</em><span>Integrator</span><em>→</em><span>Reviewer</span></div><p>Each seat hands off to the next. The reviewer's findings go back to the line.</p></div>`,
-     `<div class="card"><div class="row"><span class="tag">The workforce</span></div><h3>Many agents, many accounts.</h3><div class="chips"><span>Claude Code, multiple accounts</span><span>Codex</span><span>Gemini</span><span>Postgres on Render</span><span>Workers on Hetzner</span></div></div>`,
-     card('Self-building software',null,'Cascade.','The plugin behind it. Point it at a problem and it builds the whole platform, from engine and API to console and deploy. Every build ends with an independent, adversarial audit before anything ships.'),
-     card('AI operating system',null,'AI OS kits.','I turned Claude into a kit factory: a standing library of kits for schema mapping, site deploys, GitHub, coordination across chats, cloud deploys, and a heartbeat that advances a goal while I sleep.')])}`},
- {id:'finops',art:IC.finops,t:'AI FinOps',lay:'split',body:()=>`<div class="tx"><div class="kick">AI FinOps</div><h2>Every unit of work, <br><span>priced in dollars.</span></h2>
-    <p class="l">Finance training, applied to AI. I measure what each piece of work really costs, then make every subscription do more for the money.</p></div>
-    <ol class="vis steps"><li><b>${IC.measure}</b><span>Measure<small>Each unit of work, in tokens and in real dollars.</small></span></li>
-    <li><b>${IC.route}</b><span>Tune the routing<small>So the subscriptions do far more per dollar.</small></span></li>
-    <li><b>${IC.live}</b><span>Watch it live<small>One live dashboard across every account.</small></span></li></ol>`},
- {id:'shipped',art:IC.shipped,t:'Shipped',lay:'c wide',body:()=>`<div class="kick">Shipped</div><h2>Idea to <br><span>distribution.</span></h2>
-    <p class="l">Products I've taken from zero to one, from live client platforms to finance built as software.</p>
-    ${rail([
-     card('Sports · Platform',['live','Live'],'Tourney','A live golf tournament platform for a paying client, with live payments.','tourneynow.com'),
-     card('Finance · App',['prog','In progress'],'Tessera','A finance app, in progress. Login-gated.'),
-     card('Finance · Data',['live','In production'],'FactorFox Ingestion App','A financial document app I built in 4 hours. Cut client onboarding from about 6 months to about 6 hours.'),
-     card('Specialty finance',['prog','Building'],'VFE','Vasquez Factoring Exchange: an entire finance company that runs as software, operated end to end by code instead of back offices.'),
-     card('Financial engineering',['prog','In progress'],'FactorFox Capital','A new financial product, engineered end to end: a way to rate trade receivables, and the software that makes it possible.'),
-     card('Consumer health · AI',['live','Live'],'Sail','An AI nutritionist and calorie counter, and a browser extension that surfaces cleaner products where you shop.','sailwellness.app'),
-     card('Logistics · Fintech',['','Beta'],'Trucker Co-Pilot','An AI co-pilot for truckers. Scan loads, estimate true costs, and improve profitability through finance-driven UX.'),
-     card('AI · Data',['','R&amp;D'],'AI Toxicology Risk Model','Infers product-level toxicology risk (microplastics, PFAS, processing) where direct data doesn\'t exist.')])}`},
+     card('Golf tournaments',['live','Live'],'Tourney','A tournament platform for a paying client: sign-ups, scoring and live payments.','tourneynow.com'),
+     card('Finance',['live','In production'],'Document ingestion app','Built in 4 hours. Cut client onboarding from about 6 months to about 6 hours.'),
+     card('Finance',['prog','In progress'],'Tessera','A personal finance app, in progress.'),
+     card('Health',['live','Live'],'Sail','An AI nutritionist and calorie counter.','sailwellness.app')])}`},
+ {id:'how',art:IC.build,t:'How I work',lay:'split',body:()=>`<div class="tx"><div class="kick">How I work</div><h2>Three steps. <br><span>No mystery.</span></h2>
+    <p class="l">I build with a team of AI agents, so the work moves fast and I can show it early.</p></div>
+    <ol class="vis steps"><li><b>${IC.contact}</b><span>You send the problem<small>A call, an email, a document. Whatever you have.</small></span></li>
+    <li><b>${IC.build}</b><span>I build it, in days<small>A working version you can click, not a mockup.</small></span></li>
+    <li><b>${IC.finops}</b><span>You know the cost<small>Trained in finance: I track what every piece of work costs, so it lands on budget.</small></span></li></ol>`},
  {id:'proof',art:IC.proof,t:'Proof',lay:'split rev',body:()=>`<div class="vis zero"><b>206</b><small>government bids submitted</small></div>
     <div class="tx"><div class="kick">Proof</div><h2>I bid with it <br><span>already built.</span></h2>
     <p class="l">206 government bids submitted, many with a working prototype built for the buyer.</p>
     <div class="win"><i>${IC.star}</i><div><b>Daymond John Pitch Night winner</b><span>Won Mindspace Miami's Big Pitch Night, moderated by Daymond John (Oct 2025).</span><a class="rd" href="https://worldredeye.com/2025/10/mindspace-miamis-big-pitch-night-with-daymond-john/" target="_blank" rel="noopener">Read about it &rarr;</a></div></div></div>`},
- {id:'background',art:IC.bg,t:'Background',lay:'c',body:()=>`<div class="kick">Background</div><h2>Finance, <br><span>tested out early.</span></h2>
-    <dl class="tl"><div><dt>FIU</dt><dd>B.S. Finance &amp; Information Systems, GPA 3.56</dd></div>
-    <div><dt>Head start</dt><dd>45 credits earned early through CLEP, IB and AP</dd></div>
-    <div><dt>IB</dt><dd>International Baccalaureate Diploma</dd></div>
-    <div><dt>Beta Theta Pi</dt><dd>Chapter president</dd></div>
-    <div><dt>IFC</dt><dd>Treasurer</dd></div>
-    <div><dt>Philanthropy</dt><dd>Led a $30k+ raise</dd></div>
-    <div><dt>Coaching</dt><dd>Swim coach</dd></div></dl>`},
- {id:'contact',art:IC.contact,t:'Contact',lay:'c',body:()=>`<div class="plane">${IC.contact}</div><div class="kick">Contact</div><h2>Let's build <br><span>something real.</span></h2>
+ {id:'contact',art:IC.contact,t:'Talk to me',lay:'c',body:()=>`<div class="plane">${IC.contact}</div><div class="kick">Talk to me</div><h2>Send me <br><span>a problem.</span></h2>
+    <p class="l">What it is, who it's for, and what done looks like. I'll reply with how I'd build it.</p>
     <div><span class="mail">rob at vfe dot capital</span></div>
-    <div class="acts"><button class="btn btn-p btn-big" id="mailme">Email Robert ${ar}</button><button class="btn btn-g btn-big" id="copym">Copy email</button><a class="btn btn-g btn-big" href="resume.pdf" target="_blank" rel="noopener">View resume</a></div>
+    <div class="acts"><button class="btn btn-p btn-big" id="mailme">Email Robert ${ar}</button><button class="btn btn-g btn-big" id="copym">Copy email</button></div>
+    <a class="rd" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF) &rarr;</a>
     <div class="ctoast" role="status"></div>`}
 ];
 
